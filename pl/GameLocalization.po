@@ -1,4 +1,4 @@
-﻿# GameLocalization Polish translation.
+# GameLocalization Polish translation.
 # © 2021 Uuvana Studios Oy. All Rights Reserved.
 # 
 msgid ""
@@ -35305,8 +35305,8 @@ msgstr "/"
 #. Key:	FC13AC9A462EFE5BB1F64BB71655262E
 #. SourceLocation:	/Game/Widgets/UMG_Commands.UMG_Commands_C:WidgetTree.TextBlock_45.Text
 #: /Game/Widgets/UMG_Commands.UMG_Commands_C:WidgetTree.TextBlock_45.Text
-msgid "刃直海角骨入"
-msgstr "Ostrze idealnie wprost kości skrętu"
+msgid "Command List"
+msgstr "Lista poleceń"
 
 #. Key:	2F24DD764BC1FF51D8FA5E8905AAB21E
 #. SourceLocation:	/Game/Widgets/UMG_Coordinates.UMG_Coordinates_C:Get_EditableText_Chatbox_HintText_0 [Script Bytecode]
